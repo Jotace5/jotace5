@@ -14,14 +14,4 @@ I spent a decade as an architect designing construction projects before switchin
 
 ---
 
-## Stack
-
-**Backend:** Python, FastAPI, SQLAlchemy  
-**Frontend:** React, TypeScript, Next.js, Tailwind CSS  
-**Cloud:** AWS, Docker, Kubernetes  
-**AI/ML:** OpenAI, Gemini, LangChain  
-**Data:** PostgreSQL, DynamoDB
-
----
-
 **[LinkedIn](https://www.linkedin.com/in/juancastanop/)** · **[Portfolio](https://jotace.io)** · **[Email](mailto:juancastanop@gmail.com)**
